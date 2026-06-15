@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/web/views/checkout.jsp</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/web/assets/css/app.css</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/src/java/controller/AuthServlet.java</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/web/views/login.jsp</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/src/java/dao/AccountDAO.java</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/web/views/signup.jsp</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/src/java/controller/ProductServlet.java</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/web/views/home.jsp</file>
+            <file>file:/D:/Downloads/MShoes_v2_checkout/MShoes/MShoes_v2/src/java/dao/ProductDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
